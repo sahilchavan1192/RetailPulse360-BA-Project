@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="shopnest.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="1734"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="customers" custom_title="0" dock_id="1" table="4,9:maincustomers"/><dock_state state="000000ff00000000fd00000001000000020000043b000002aefc0100000001fb000000160064006f0063006b00420072006f007700730065003101000000000000043b0000011800ffffff000002580000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings/></tab_browse><tab_sql><sql name="SQL 1*">WITH first_order AS (
+    SELECT
+        customer_id,
+        STRFTIME('%Y-%m', MIN(order_date))  AS cohort_month
+    FROM orders
+    WHERE order_status = 'Delivered'
+    GROUP BY customer_id
+),
+customer_orders AS (
+    SELECT
+        o.customer_id,
+        fo.cohort_month,
+        STRFTIME('%Y-%m', o.order_date)     AS order_month,
+        CAST(
+            (JULIANDAY(o.order_date) -
+             JULIANDAY(fo.cohort_month || '-01'))
+        / 30 AS INTEGER)                    AS month_number
+    FROM orders o
+    JOIN first_order fo
+        ON o.customer_id = fo.customer_id
+    WHERE o.order_status = 'Delivered'
+),
+cohort_sizes AS (
+    SELECT
+        cohort_month,
+        COUNT(DISTINCT customer_id)         AS cohort_size
+    FROM first_order
+    GROUP BY cohort_month
+),
+retention AS (
+    SELECT
+        cohort_month,
+        month_number,
+        COUNT(DISTINCT customer_id)         AS retained_customers
+    FROM customer_orders
+    GROUP BY cohort_month, month_number
+)
+SELECT
+    r.cohort_month,
+    cs.cohort_size,
+    r.month_number,
+    r.retained_customers,
+    ROUND(
+        r.retained_customers * 100.0 /
+        cs.cohort_size
+    , 1)                                    AS retention_rate_pct
+FROM retention r
+JOIN cohort_sizes cs
+    ON r.cohort_month = cs.cohort_month
+WHERE r.month_number BETWEEN 0 AND 12
+ORDER BY r.cohort_month, r.month_number;</sql><current_tab id="0"/></tab_sql></sqlb_project>
