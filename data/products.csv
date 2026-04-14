@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,price_inr,cost_price_inr,stock_qty,rating,is_active
+PROD0001,Tablet Cover Plus,Electronics,Noise,21307.2,12690.53,318,4.7,0
+PROD0002,Bluetooth Speaker Plus,Electronics,Zebronics,56065.02,31712.55,466,4.3,1
+PROD0003,Bluetooth Speaker Pro,Electronics,BoAt,68297.57,38449.82,302,4.8,1
+PROD0004,Webcam HD,Electronics,Zebronics,37074.61,19323.37,123,3.6,1
+PROD0005,Tablet Cover Pro,Electronics,Portronics,31113.81,14242.29,414,4.5,1
+PROD0006,LED Desk Lamp Lite,Electronics,Noise,49908.21,28893.42,493,4.3,1
+PROD0007,Wireless Earbuds Max,Electronics,Noise,48902.26,30613.34,298,4.9,1
+PROD0008,Power Bank 20000mAh Classic,Electronics,Realme,72898.52,49606.22,259,3.7,1
+PROD0009,Smart Watch Max,Electronics,Portronics,68080.25,39592.88,426,3.4,1
+PROD0010,USB-C Hub Pro,Electronics,Portronics,4751.76,2913.01,55,4.6,1
+PROD0011,Webcam HD Pro,Electronics,Realme,40385.26,21366.86,18,4.3,1
+PROD0012,USB-C Hub Max,Electronics,Noise,43906.4,21478.16,102,3.4,1
+PROD0013,Wireless Earbuds Lite,Electronics,Realme,28349.16,15654.41,305,4.2,1
+PROD0014,Wireless Earbuds,Electronics,Realme,47786.19,24182.3,396,5.0,1
+PROD0015,Webcam HD Plus,Electronics,Realme,70083.68,34316.86,126,3.6,1
+PROD0016,Smart Watch Plus,Electronics,Noise,29139.72,16394.66,139,4.2,1
+PROD0017,Laptop Stand Lite,Electronics,Zebronics,13161.12,7508.65,43,3.6,1
+PROD0018,Wireless Earbuds Classic,Electronics,Realme,29033.23,18220.97,165,3.7,1
+PROD0019,Wireless Earbuds Lite,Electronics,BoAt,83888.99,38608.95,63,3.9,1
+PROD0020,Bluetooth Speaker Plus,Electronics,Zebronics,36411.07,21515.31,414,3.9,1
+PROD0021,Smart Watch Classic,Electronics,Noise,65458.61,33535.78,344,4.2,0
+PROD0022,Wireless Earbuds Max,Electronics,Zebronics,13814.16,6318.82,381,3.8,1
+PROD0023,Laptop Stand Classic,Electronics,Realme,15599.81,9579.12,328,3.1,1
+PROD0024,LED Desk Lamp,Electronics,Zebronics,25154.16,12881.02,7,4.9,1
+PROD0025,Mechanical Keyboard Classic,Electronics,Zebronics,28540.81,13207.65,213,3.4,1
+PROD0026,Power Bank 20000mAh Max,Electronics,Noise,2052.52,1234.44,349,3.6,1
+PROD0027,Laptop Stand Max,Electronics,Portronics,20879.25,13873.35,103,4.2,1
+PROD0028,Webcam HD Pro,Electronics,BoAt,23448.22,13597.32,360,4.5,1
+PROD0029,Laptop Stand Max,Electronics,Noise,48724.69,22137.72,489,4.4,1
+PROD0030,Mechanical Keyboard Plus,Electronics,BoAt,48613.52,26742.43,239,4.5,1
+PROD0031,Power Bank 20000mAh Pro,Electronics,BoAt,55216.8,38046.94,352,3.2,1
+PROD0032,USB-C Hub Plus,Electronics,Zebronics,18801.73,11335.57,239,3.9,1
+PROD0033,Smart Watch Max,Electronics,Realme,15159.75,9581.4,287,4.3,1
+PROD0034,USB-C Hub Classic,Electronics,BoAt,64534.92,40989.88,85,4.2,1
+PROD0035,Laptop Stand Pro,Electronics,BoAt,55674.64,36885.85,119,3.0,1
+PROD0036,Webcam HD Pro,Electronics,BoAt,15973.58,10773.04,69,4.8,1
+PROD0037,Power Bank 20000mAh,Electronics,Zebronics,55972.71,27732.11,404,3.1,1
+PROD0038,Power Bank 20000mAh,Electronics,Noise,48231.59,28160.59,232,4.6,1
+PROD0039,Wireless Earbuds Max,Electronics,Realme,79449.95,38746.27,359,4.3,1
+PROD0040,Wireless Earbuds Pro,Electronics,Realme,63898.77,35486.0,300,4.1,1
+PROD0041,Sports Shoes Plus,Fashion,Peter England,2291.14,1362.99,75,4.5,1
+PROD0042,Watch Strap Max,Fashion,Fabindia,3443.72,2106.47,458,4.7,1
+PROD0043,Jogger Pants Plus,Fashion,Raymond,1497.52,809.33,116,3.9,1
+PROD0044,Sunglasses Classic,Fashion,Peter England,2228.94,1148.39,231,3.0,1
+PROD0045,Sports Shoes Plus,Fashion,Biba,4965.77,2815.72,402,4.7,0
+PROD0046,Watch Strap Classic,Fashion,Peter England,964.45,580.28,493,4.8,1
+PROD0047,Handbag Pro,Fashion,Peter England,1493.14,722.8,412,5.0,1
+PROD0048,Denim Jacket,Fashion,Biba,5589.72,2874.73,229,3.1,1
+PROD0049,Denim Jacket,Fashion,Peter England,6965.65,4774.09,22,3.7,1
+PROD0050,Handbag Pro,Fashion,Raymond,3362.57,1575.59,434,4.9,1
+PROD0051,Sunglasses Classic,Fashion,W for Woman,2652.54,1615.38,78,3.9,1
+PROD0052,Formal Shirt Plus,Fashion,Raymond,7211.16,4248.53,189,3.5,1
+PROD0053,Denim Jacket Max,Fashion,Fabindia,5579.37,2628.92,314,3.2,1
+PROD0054,Handbag Pro,Fashion,Peter England,5542.71,3103.91,481,4.4,1
+PROD0055,Sports Shoes Max,Fashion,Fabindia,5629.16,3049.62,25,4.0,1
+PROD0056,Cotton Kurta Max,Fashion,W for Woman,5878.61,2730.93,120,3.4,0
+PROD0057,Sunglasses Classic,Fashion,Biba,4757.73,2679.81,82,4.3,1
+PROD0058,Cotton Kurta Plus,Fashion,Fabindia,940.01,444.53,479,4.7,0
+PROD0059,Sunglasses Pro,Fashion,Fabindia,693.61,398.19,382,3.7,1
+PROD0060,Cotton Kurta Lite,Fashion,W for Woman,390.03,240.37,294,3.9,1
+PROD0061,Ethnic Saree,Fashion,Peter England,7463.16,3686.1,46,3.0,1
+PROD0062,Sunglasses Plus,Fashion,Peter England,5074.42,3286.39,247,3.5,1
+PROD0063,Leather Wallet,Fashion,Raymond,5634.4,3758.36,221,3.6,1
+PROD0064,Jogger Pants Plus,Fashion,Raymond,7905.77,4242.53,201,4.3,1
+PROD0065,Jogger Pants,Fashion,Raymond,6179.11,2867.35,47,3.8,1
+PROD0066,Ethnic Saree Max,Fashion,W for Woman,6294.69,2894.53,411,4.6,1
+PROD0067,Ethnic Saree Lite,Fashion,Biba,1014.54,694.31,318,4.5,1
+PROD0068,Sports Shoes,Fashion,Peter England,6378.28,4100.35,356,4.2,1
+PROD0069,Sports Shoes Pro,Fashion,Peter England,1186.25,628.78,259,4.5,1
+PROD0070,Watch Strap,Fashion,Fabindia,3824.56,2485.91,271,3.6,1
+PROD0071,Denim Jacket Plus,Fashion,W for Woman,4274.34,2552.03,22,4.0,1
+PROD0072,Leather Wallet Classic,Fashion,Biba,6609.87,3256.87,381,3.1,1
+PROD0073,Leather Wallet Pro,Fashion,Peter England,2266.54,1369.67,290,3.9,1
+PROD0074,Ethnic Saree Plus,Fashion,Raymond,3178.29,2204.16,382,4.2,1
+PROD0075,Cotton Kurta,Fashion,Peter England,1196.63,649.75,359,4.7,0
+PROD0076,Sports Shoes Classic,Fashion,Peter England,2226.45,1310.21,377,3.6,1
+PROD0077,Ethnic Saree Plus,Fashion,Peter England,1576.94,872.07,261,4.3,1
+PROD0078,Ethnic Saree,Fashion,W for Woman,5374.57,3349.94,440,4.1,1
+PROD0079,Formal Shirt Lite,Fashion,Biba,606.14,312.87,182,4.2,0
+PROD0080,Formal Shirt Pro,Fashion,W for Woman,5402.44,3581.23,156,4.1,1
+PROD0081,Storage Box Classic,Home & Kitchen,Prestige,8701.38,5478.09,77,4.9,1
+PROD0082,Storage Box,Home & Kitchen,Pigeon,12104.41,7289.43,281,3.6,1
+PROD0083,Air Purifier Classic,Home & Kitchen,Bajaj,271.82,185.89,495,3.2,1
+PROD0084,Storage Box Lite,Home & Kitchen,Prestige,13798.91,7114.2,45,3.9,1
+PROD0085,Bedsheet Set Plus,Home & Kitchen,Bajaj,8122.5,4917.15,464,3.4,1
+PROD0086,Wall Clock Classic,Home & Kitchen,Solimo,14152.49,8203.03,321,3.9,0
+PROD0087,Storage Box Plus,Home & Kitchen,Pigeon,7965.63,4139.7,267,3.5,1
+PROD0088,Steel Water Bottle Lite,Home & Kitchen,Pigeon,4563.98,2058.66,475,4.2,0
+PROD0089,Pressure Cooker,Home & Kitchen,Bajaj,10885.97,6030.69,460,4.8,1
+PROD0090,Wall Clock Lite,Home & Kitchen,Milton,14445.87,7702.8,37,5.0,1
+PROD0091,Mixer Grinder Classic,Home & Kitchen,Solimo,3916.54,1789.09,83,4.7,1
+PROD0092,Bedsheet Set Max,Home & Kitchen,Solimo,8013.72,4091.81,373,4.6,1
+PROD0093,Steel Water Bottle Plus,Home & Kitchen,Milton,1957.78,1152.34,210,3.3,1
+PROD0094,Non-Stick Pan Max,Home & Kitchen,Prestige,13839.54,8501.74,176,4.2,1
+PROD0095,Mixer Grinder Pro,Home & Kitchen,Milton,13022.42,5974.44,366,3.3,1
+PROD0096,Mixer Grinder Pro,Home & Kitchen,Bajaj,4632.03,3053.66,496,4.4,1
+PROD0097,Storage Box Pro,Home & Kitchen,Solimo,13721.05,7594.11,337,3.3,1
+PROD0098,Curtain Pair Max,Home & Kitchen,Bajaj,13108.5,8722.32,414,4.6,1
+PROD0099,Induction Cooktop,Home & Kitchen,Prestige,1331.25,762.65,438,3.4,1
+PROD0100,Non-Stick Pan Max,Home & Kitchen,Milton,8185.42,3842.18,361,4.8,1
+PROD0101,Curtain Pair Classic,Home & Kitchen,Milton,12954.0,7049.27,186,3.9,1
+PROD0102,Induction Cooktop Pro,Home & Kitchen,Bajaj,4586.78,2784.72,287,4.4,1
+PROD0103,Air Purifier,Home & Kitchen,Solimo,2263.88,1417.69,200,3.9,1
+PROD0104,Pressure Cooker Plus,Home & Kitchen,Milton,13894.75,8299.79,370,4.2,1
+PROD0105,Induction Cooktop Lite,Home & Kitchen,Solimo,2798.1,1951.78,234,4.8,1
+PROD0106,Steel Water Bottle,Home & Kitchen,Bajaj,856.99,565.56,90,4.6,1
+PROD0107,Storage Box Pro,Home & Kitchen,Bajaj,13032.17,6547.39,86,4.8,1
+PROD0108,Wall Clock Classic,Home & Kitchen,Milton,6601.78,4588.51,69,4.6,0
+PROD0109,Induction Cooktop Max,Home & Kitchen,Bajaj,11284.54,6284.01,282,4.4,1
+PROD0110,Air Purifier Classic,Home & Kitchen,Milton,2954.24,1875.04,19,4.4,1
+PROD0111,Storage Box Max,Home & Kitchen,Solimo,7685.63,3893.73,142,3.9,1
+PROD0112,Wall Clock Lite,Home & Kitchen,Solimo,11201.76,5678.05,118,3.5,1
+PROD0113,Curtain Pair Max,Home & Kitchen,Bajaj,12236.15,6552.83,222,3.3,0
+PROD0114,Storage Box Max,Home & Kitchen,Prestige,2109.3,978.68,174,3.4,1
+PROD0115,Storage Box Lite,Home & Kitchen,Prestige,10644.35,7295.42,402,3.9,1
+PROD0116,Air Purifier Lite,Home & Kitchen,Solimo,10103.74,5416.59,478,4.6,0
+PROD0117,Air Purifier Plus,Home & Kitchen,Prestige,534.17,342.31,83,3.7,1
+PROD0118,Induction Cooktop Classic,Home & Kitchen,Bajaj,13641.89,9484.88,412,3.9,1
+PROD0119,Non-Stick Pan Plus,Home & Kitchen,Prestige,6980.13,3322.54,249,4.9,1
+PROD0120,Curtain Pair Classic,Home & Kitchen,Milton,14324.19,8729.28,447,3.6,1
+PROD0121,Sunscreen SPF70 Max,Personal Care,Himalaya,1204.02,656.23,10,3.6,0
+PROD0122,Lip Balm Pack,Personal Care,Biotique,1335.27,767.6,121,3.4,1
+PROD0123,Shampoo Pro,Personal Care,WOW,1596.26,831.42,313,3.7,1
+PROD0124,Face Wash Pro,Personal Care,Mamaearth,2303.17,1416.01,221,4.8,1
+PROD0125,Hair Oil Classic,Personal Care,Plum,1575.52,975.83,147,4.9,1
+PROD0126,Body Lotion Pro,Personal Care,Plum,175.29,104.94,110,3.1,1
+PROD0127,Moisturiser SPF50 Lite,Personal Care,Plum,1823.9,1054.06,360,3.2,1
+PROD0128,Shampoo Pro Max,Personal Care,WOW,1310.44,768.02,131,3.7,1
+PROD0129,Sunscreen SPF70 Pro,Personal Care,Mamaearth,227.07,132.88,13,4.9,1
+PROD0130,Face Wash Plus,Personal Care,WOW,623.52,331.41,239,3.0,1
+PROD0131,Electric Trimmer Classic,Personal Care,Biotique,1179.09,551.48,168,4.9,1
+PROD0132,Eye Cream Plus,Personal Care,Biotique,1135.02,708.49,302,4.3,1
+PROD0133,Hair Oil Classic,Personal Care,Himalaya,2405.68,1450.39,194,5.0,1
+PROD0134,Moisturiser SPF50,Personal Care,Biotique,921.59,445.59,368,4.3,1
+PROD0135,Hair Oil Plus,Personal Care,Mamaearth,820.17,483.73,324,3.7,1
+PROD0136,Hair Oil Lite,Personal Care,Mamaearth,850.38,583.02,462,4.3,1
+PROD0137,Electric Trimmer Pro,Personal Care,Biotique,2443.62,1496.79,54,4.7,1
+PROD0138,Shampoo Pro Plus,Personal Care,Himalaya,1803.15,1032.95,368,3.6,1
+PROD0139,Face Serum,Personal Care,WOW,2029.0,1153.28,202,4.5,1
+PROD0140,Face Serum Classic,Personal Care,Plum,1211.21,587.89,491,3.1,1
+PROD0141,Moisturiser SPF50 Lite,Personal Care,Mamaearth,969.06,626.44,382,5.0,1
+PROD0142,Electric Trimmer Classic,Personal Care,WOW,785.04,549.27,228,3.5,1
+PROD0143,Face Serum Classic,Personal Care,Himalaya,2006.11,948.01,413,4.4,1
+PROD0144,Hair Oil,Personal Care,WOW,2262.73,1218.24,297,3.6,1
+PROD0145,Lip Balm Pack Max,Personal Care,Plum,1797.47,1219.18,50,3.3,1
+PROD0146,Electric Trimmer Plus,Personal Care,Himalaya,667.24,368.09,49,4.1,1
+PROD0147,Shampoo Pro Lite,Personal Care,Himalaya,2391.5,1519.21,378,5.0,1
+PROD0148,Hair Oil Max,Personal Care,Mamaearth,1305.12,653.25,312,4.5,1
+PROD0149,Face Wash Max,Personal Care,Plum,1760.26,975.19,100,4.0,1
+PROD0150,Shampoo Pro Lite,Personal Care,Mamaearth,407.34,262.05,322,3.2,1
+PROD0151,Shampoo Pro Lite,Personal Care,Mamaearth,588.36,278.33,308,4.7,1
+PROD0152,Sunscreen SPF70 Classic,Personal Care,Mamaearth,489.79,288.49,335,4.1,1
+PROD0153,Body Lotion Plus,Personal Care,Himalaya,1011.01,494.83,64,4.6,1
+PROD0154,Eye Cream Pro,Personal Care,Plum,1481.29,723.64,348,3.4,1
+PROD0155,Moisturiser SPF50 Pro,Personal Care,Biotique,2414.11,1665.19,124,4.5,1
+PROD0156,Face Wash Pro,Personal Care,Himalaya,1602.11,1110.98,369,4.8,0
+PROD0157,Shampoo Pro Pro,Personal Care,WOW,2286.99,1424.1,466,4.1,1
+PROD0158,Face Wash Plus,Personal Care,Mamaearth,2230.74,1182.88,448,3.1,1
+PROD0159,Electric Trimmer Pro,Personal Care,WOW,593.47,307.48,414,3.5,1
+PROD0160,Face Wash Pro,Personal Care,Himalaya,165.79,111.67,248,4.5,1
+PROD0161,Highlighter Pack Max,Books & Stationery,Camlin,834.06,531.95,83,3.7,1
+PROD0162,Planner 2025 Pro,Books & Stationery,Classmate,485.27,310.08,111,3.2,1
+PROD0163,Highlighter Pack,Books & Stationery,Luxor,235.05,148.56,52,4.3,1
+PROD0164,Data Analytics Handbook Plus,Books & Stationery,Classmate,756.14,524.87,20,4.9,1
+PROD0165,Fountain Pen Lite,Books & Stationery,Penguin India,593.66,330.15,450,3.9,1
+PROD0166,Notebook Set Max,Books & Stationery,Luxor,613.12,408.13,500,3.8,1
+PROD0167,Business Strategy Guide Lite,Books & Stationery,Oxford,282.29,175.73,35,3.1,1
+PROD0168,Sticky Notes Pro,Books & Stationery,Penguin India,696.13,414.2,448,4.8,1
+PROD0169,Fountain Pen Lite,Books & Stationery,Oxford,95.13,47.15,157,3.4,1
+PROD0170,Sketch Pad A4 Classic,Books & Stationery,Classmate,764.0,399.79,456,4.4,1
+PROD0171,Ruler Set,Books & Stationery,Oxford,573.46,292.95,176,4.2,1
+PROD0172,Business Strategy Guide Lite,Books & Stationery,Luxor,597.88,396.23,171,4.8,1
+PROD0173,Sketch Pad A4 Classic,Books & Stationery,Camlin,183.3,116.52,187,3.6,1
+PROD0174,Python for Everyone Classic,Books & Stationery,Classmate,249.99,161.35,498,3.4,1
+PROD0175,Planner 2025 Max,Books & Stationery,Classmate,867.83,508.26,470,3.4,1
+PROD0176,Ruler Set,Books & Stationery,Oxford,234.68,114.13,128,4.1,1
+PROD0177,Fountain Pen Plus,Books & Stationery,Classmate,709.11,383.64,164,3.8,1
+PROD0178,Fountain Pen,Books & Stationery,Classmate,308.8,211.82,141,3.2,1
+PROD0179,Business Strategy Guide Pro,Books & Stationery,Classmate,777.39,394.13,239,3.7,1
+PROD0180,Highlighter Pack Max,Books & Stationery,Penguin India,595.33,286.03,188,4.0,1
+PROD0181,Notebook Set Plus,Books & Stationery,Penguin India,147.27,79.89,96,4.1,1
+PROD0182,Fountain Pen Pro,Books & Stationery,Penguin India,724.77,401.17,200,3.2,1
+PROD0183,Planner 2025 Max,Books & Stationery,Penguin India,920.56,434.81,316,3.3,1
+PROD0184,Sketch Pad A4 Plus,Books & Stationery,Camlin,70.03,43.93,143,3.8,1
+PROD0185,Fountain Pen Classic,Books & Stationery,Oxford,294.29,160.37,390,3.5,1
+PROD0186,Planner 2025 Max,Books & Stationery,Classmate,788.91,372.66,141,4.6,1
+PROD0187,Notebook Set,Books & Stationery,Camlin,882.42,459.04,178,4.7,1
+PROD0188,Fountain Pen Pro,Books & Stationery,Penguin India,438.76,222.77,8,4.7,1
+PROD0189,Business Strategy Guide Lite,Books & Stationery,Classmate,956.52,615.86,494,3.4,1
+PROD0190,Highlighter Pack Plus,Books & Stationery,Oxford,808.87,503.62,338,4.7,0
+PROD0191,Planner 2025 Max,Books & Stationery,Luxor,471.77,239.63,193,4.3,1
+PROD0192,Sketch Pad A4,Books & Stationery,Classmate,944.19,429.95,409,4.2,1
+PROD0193,Ruler Set Classic,Books & Stationery,Penguin India,790.85,436.23,475,4.8,1
+PROD0194,Planner 2025 Max,Books & Stationery,Camlin,156.83,104.14,390,4.5,1
+PROD0195,Sticky Notes,Books & Stationery,Camlin,310.34,183.25,101,4.7,0
+PROD0196,Data Analytics Handbook Pro,Books & Stationery,Classmate,821.3,405.05,254,4.9,1
+PROD0197,Sketch Pad A4,Books & Stationery,Penguin India,676.73,356.11,97,4.2,1
+PROD0198,Fountain Pen Max,Books & Stationery,Luxor,319.83,170.25,75,4.7,0
+PROD0199,Highlighter Pack,Books & Stationery,Camlin,762.99,504.48,71,3.9,1
+PROD0200,Data Analytics Handbook Pro,Books & Stationery,Classmate,56.36,38.98,385,4.8,1
