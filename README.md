@@ -169,12 +169,6 @@ python scripts/phase4_modelling.py
 
 ---
 
-## Dataset
-
-All data is synthetically generated using Python's Faker library with Indian locale (`en_IN`). No real customer data is used. The dataset simulates realistic Indian e-commerce patterns — Indian names, cities, brands, price ranges and purchase behaviour.
-
----
-
 ## Contact
 
 **Sahil Chavan**  
